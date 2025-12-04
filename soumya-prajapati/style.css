@@ -1,0 +1,102 @@
+:root {
+  --overlay-bg: rgba(0,0,0,0.45);
+  --primary-white: #ffffff;
+}
+
+body {
+  font-family: "Montserrat", system-ui;
+  background: #f7f7f8;
+  margin: 0;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.carousel-item {
+  height: 100vh;
+  background: #222;
+  position: relative;
+}
+
+.slide-bg {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--overlay-bg);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  color: var(--primary-white);
+  padding: 2rem;
+  max-width: 960px;
+}
+
+.hero h1 {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  text-shadow: 0 4px 18px rgba(0,0,0,0.4);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.btn-cta {
+  padding: 0.75rem 1.6rem;
+  border-radius: 40px;
+  font-weight: 600;
+}
+
+.small-caption {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  color: rgba(255,255,255,0.9);
+  padding: 0.4rem 0.6rem;
+  background: rgba(0,0,0,0.2);
+  font-size: 0.9rem;
+  border-radius: 6px;
+}
+
+/* Messages Section */
+.page-section {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.section-desc {
+  max-width: 700px;
+  margin: auto;
+}
+
+.message-box {
+  max-width: 700px;
+  margin: 1.5rem auto;
+}
+
+.msg {
+  background: #fff;
+  padding: 1rem 1.4rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
